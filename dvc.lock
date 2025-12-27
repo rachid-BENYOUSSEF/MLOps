@@ -5,18 +5,18 @@ stages:
     deps:
     - path: evaluate.py
       hash: md5
-      md5: 8e7dc7af14dfc392e5761267141f71d7
-      size: 1005
+      md5: 1498cdb05d1f8cb38817c806f3d50a25
+      size: 1028
     - path: image.jpg
       hash: md5
       md5: 1aabdd75397455032808ffe1f3c65be7
       size: 20105
-    - path: potato_model.keras
+    - path: potato_model.h5
       hash: md5
-      md5: ad1a0d38a597985379dd1af9afc41450
-      size: 101318357
+      md5: dfb9e8b1831e8913ac73b7c2f899d555
+      size: 101056680
     outs:
     - path: metrics.json
       hash: md5
-      md5: 06ca601703616b4d65a03f645ac5b27c
+      md5: 0ca3990c6aa46be136028e724381ecff
       size: 118

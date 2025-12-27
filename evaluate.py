@@ -4,13 +4,14 @@ from tensorflow.keras.preprocessing import image
 import numpy as np
 import json
 import os
+from google.colab import drive
 import time  # <--- CRUCIAL pour corriger l'erreur
 
 def validate():
     # On utilise maintenant le nom en minuscules
-    model_path = 'potato_model.keras'
-    img_path = 'image.jpg' 
-    
+    model_path = 'potato_model.h5'
+    img_path = 'image.jpg'
+
     if not os.path.exists(model_path) or not os.path.exists(img_path):
         result = {
             "date": time.strftime("%Y-%m-%d %H:%M:%S"),

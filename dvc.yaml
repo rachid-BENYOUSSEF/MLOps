@@ -2,7 +2,7 @@ stages:
   validate:
     cmd: python evaluate.py
     deps:
-      - potato_model.keras
+      - potato_model.h5
       - image.jpg
       - evaluate.py
     metrics:
