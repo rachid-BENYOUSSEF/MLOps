@@ -5,7 +5,7 @@ import json
 import os
 
 app = Flask(__name__)
-model = load_model('potato_model.keras')
+model = load_model('potato_model.h5')
 
 @app.route('/')
 def home():
