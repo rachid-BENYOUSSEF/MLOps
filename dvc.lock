@@ -1,0 +1,22 @@
+schema: '2.0'
+stages:
+  validate:
+    cmd: python evaluate.py
+    deps:
+    - path: evaluate.py
+      hash: md5
+      md5: 8e7dc7af14dfc392e5761267141f71d7
+      size: 1005
+    - path: image.jpg
+      hash: md5
+      md5: 1aabdd75397455032808ffe1f3c65be7
+      size: 20105
+    - path: potato_model.keras
+      hash: md5
+      md5: ad1a0d38a597985379dd1af9afc41450
+      size: 101318357
+    outs:
+    - path: metrics.json
+      hash: md5
+      md5: 06ca601703616b4d65a03f645ac5b27c
+      size: 118

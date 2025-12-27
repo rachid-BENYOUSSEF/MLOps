@@ -1,0 +1,10 @@
+stages:
+  validate:
+    cmd: python evaluate.py
+    deps:
+      - potato_model.keras
+      - image.jpg
+      - evaluate.py
+    metrics:
+      - metrics.json:
+          cache: false
